@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0 — 2026-12-03
+- **New:** Voice typing: tap the microphone in the remote's text box and speak.
+
+## 0.19.1 — 2026-12-03
+- **Fixed:** first key press on the remote no longer waits several seconds.
+
 ## 0.19.0 — 2026-12-03
 - **New:** Update from inside the app: Ping Remot checks for new versions and installs them.
 - **Improved:** Any app on the TV can be pinned as a remote shortcut (hold it in the Apps list).
