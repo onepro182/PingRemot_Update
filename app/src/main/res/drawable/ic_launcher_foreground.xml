@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ping Remot: a TV remote with ping signal waves. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:strokeColor="#FFFFAA28" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M48.21,33.11A9,9 0 0 1 59.79,33.11M43.07,26.98A17,17 0 0 1 64.93,26.98M37.93,20.85A25,25 0 0 1 70.07,20.85" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M45,46h18a6,6 0 0 1 6,6v28a6,6 0 0 1 -6,6h-18a6,6 0 0 1 -6,-6v-28a6,6 0 0 1 6,-6z" />
+    <path android:fillColor="#FF14367A" android:pathData="M54,52m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0" />
+    <path android:fillColor="#FFFFAA28" android:pathData="M54,52m-3.5,0a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#FF14367A" android:fillAlpha="0.35" android:pathData="M45,72m-2.4,0a2.4,2.4 0 1,0 4.8,0a2.4,2.4 0 1,0 -4.8,0M63,72m-2.4,0a2.4,2.4 0 1,0 4.8,0a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:fillColor="#FFFFAA28" android:pathData="M54,72m-2.4,0a2.4,2.4 0 1,0 4.8,0a2.4,2.4 0 1,0 -4.8,0" />
+</vector>
