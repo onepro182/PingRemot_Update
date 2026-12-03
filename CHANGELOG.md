@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.21.5 — 2026-12-03
+- **Fixed:** the chosen language is applied to the whole app at startup.
+- **Improved:** compact Overview header with one logo, the TV name and its status.
+
 ## 0.21.4 — 2026-12-03
 - **Improved:** 3D-style icons on Files and Tweaks rows and in file menus.
 
