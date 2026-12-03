@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.2 — 2026-12-03
+- **New:** live circular gauges for CPU, memory and storage on Overview.
+- **Improved:** Overview buttons are now Send file, Debloat, Install app, with 3D-style icons.
+- **Improved:** Ping Remot logo at the top left of Overview.
+- **Fixed:** Theme and Language buttons wrap instead of squeezing; new texts follow the chosen language.
+
 ## 0.21.1 — 2026-12-03
 - **New:** French. Settings now has Theme (Auto, Light, Dark, Blue) and Language (Auto, English, Français, Español).
 - **New:** Check for updates now, in Settings.
