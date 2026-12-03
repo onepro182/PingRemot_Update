@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.1 — 2026-12-03
+- **New:** French. Settings now has Theme (Auto, Light, Dark, Blue) and Language (Auto, English, Français, Español).
+- **New:** Check for updates now, in Settings.
+- **Improved:** the debloat-list card and the TV's Android update card moved from Overview to Settings.
+
 ## 0.21.0 — 2026-12-03
 - **New:** Tweaks: Stop background apps, and a Sleep timer.
 
