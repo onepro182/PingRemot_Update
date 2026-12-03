@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.3 — 2026-12-03
+- **Fixed:** French now applies to the whole app (it was missing from the APK).
+- **Improved:** 3D-style icons on the tab bar and status rows.
+- **Fixed:** more space between the logo and the TV name.
+
 ## 0.21.2 — 2026-12-03
 - **New:** live circular gauges for CPU, memory and storage on Overview.
 - **Improved:** Overview buttons are now Send file, Debloat, Install app, with 3D-style icons.
