@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.21.4 — 2026-12-03
+- **Improved:** 3D-style icons on Files and Tweaks rows and in file menus.
+
 ## 0.21.3 — 2026-12-03
 - **Fixed:** French now applies to the whole app (it was missing from the APK).
 - **Improved:** 3D-style icons on the tab bar and status rows.
