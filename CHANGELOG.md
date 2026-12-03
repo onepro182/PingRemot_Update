@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.20.1 — 2026-12-03
+- **Improved:** new About screen with Ping Remot logo, credits and licence.
+- **Improved:** Ping Remot logo on the connected TV tile.
+- **Fixed:** removed the Home screen card from Tweaks.
+
 ## 0.20.0 — 2026-12-03
 - **New:** Voice typing: tap the microphone in the remote's text box and speak.
 
