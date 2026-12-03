@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.21.0 — 2026-12-03
+- **New:** Tweaks: Stop background apps, and a Sleep timer.
+
 ## 0.20.3 — 2026-12-03
 - **Improved:** simpler About and Settings screens.
 
