@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.20.3 — 2026-12-03
+- **Improved:** simpler About and Settings screens.
+
 ## 0.20.1 — 2026-12-03
 - **Improved:** new About screen with Ping Remot logo, credits and licence.
 - **Improved:** Ping Remot logo on the connected TV tile.
